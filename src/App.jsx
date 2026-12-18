@@ -6,7 +6,7 @@
    ========================================================= */
 import { StrictMode, useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import './app.css';
+import './App.css';
 
 /* =========================================================
    VIAJES REALES DE SANTINIA
