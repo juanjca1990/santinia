@@ -23,7 +23,7 @@ import './app.css';
    - Si todavía no tenés un dato, dejá la lista vacía [] o null:
      la web muestra un espacio marcado "FALTA" en lugar de inventar.
    - Nunca pongas precios en fotos. Si hace falta un precio, va como
-     texto y con el formato "por persona en base doble · desde"
+     texto y con el formato "por persona en base doble · desde."
    ========================================================= */
 const VIAJES = [
 
