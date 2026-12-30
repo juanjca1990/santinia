@@ -841,7 +841,6 @@ function Portada() {
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: 24 }}>
           <span className="pildora pildora--vidrio">Agencia de viajes · Trelew, Chubut</span>
           <h1 className="h1">Más que una agencia, somos tus <span style={{ color: 'var(--celeste)' }}>cómplices de viaje</span></h1>
-          <div className="linea" />
           <p className="bajada" style={{ color: '#E4EBF3', maxWidth: 520 }}>En Santinia diseñamos cada experiencia con creatividad, calidez y atención a cada detalle.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, marginTop: 8 }}>
             <BotonWa clase="boton boton--naranja" msg="Hola, quiero hacer una consulta de viaje">Escribinos por WhatsApp</BotonWa>
@@ -1055,7 +1054,6 @@ function SliderViajes() {
               <div className="vr__texto" key={v.id} aria-hidden="true" style={{ '--destaque': v.color || 'var(--celeste)' }}>
                 <span className="vr__mascara"><span className="vr__anim"><span className="pildora pildora--vidrio">{etiqueta(v)}</span></span></span>
                 <h3 className="vr__titulo"><span className="vr__mascara"><span className="vr__anim vr__d1"><Titulo t={v.titulo} /></span></span></h3>
-                <span className="vr__mascara"><span className="vr__anim vr__d2"><span className="linea" style={{ display: 'block' }} /></span></span>
                 <p className="bajada vr__anim vr__d3">{v.resumen}</p>
                 <div className="vr__botones vr__anim vr__d4">
                   <a className="boton boton--naranja" href={fichaUrl(v.id)}>Ver cómo fue</a>
@@ -1107,7 +1105,6 @@ function GiftCard() {
         <div className="inicio-gift__texto">
           <span className="antetitulo" style={{ color: 'var(--bordo)' }}>Gift card</span>
           <h2 className="h2">Regalá un viaje. <span style={{ color: 'var(--azul)' }}>Que elija a dónde ir.</span></h2>
-          <div className="linea" />
           <p className="bajada">Vos elegís el monto y quien la recibe elige el destino. Es el regalo que no entra en una caja.</p>
           <BotonWa clase="boton boton--naranja" msg="Hola, quiero regalar una gift card de Santinia">Quiero regalar un viaje</BotonWa>
         </div>
@@ -1147,7 +1144,6 @@ function Instagram() {
       <div className="inicio-insta__texto">
         <span className="antetitulo" style={{ color: 'var(--naranja)' }}>Instagram</span>
         <h2 className="h2">Seguí nuestros viajes en <span style={{ color: 'var(--bordo)' }}>Instagram</span></h2>
-        <div className="linea" />
         <p className="bajada" style={{ color: 'var(--gris)' }}>Salidas, destinos, ideas para tu próxima valija y lo que vivimos en cada viaje.</p>
         <a className="boton boton--tinta" href="https://www.instagram.com/santinia.travel/" target="_blank" rel="noopener">@santinia.travel</a>
       </div>
@@ -1209,7 +1205,6 @@ function ConCeferino() {
       <div className="contenedor seccion">
         <span className="antetitulo" style={{ color: 'var(--naranja)' }}>Viajes reales · En el micro de Ceferino</span>
         <h2 className="h2">Los viajes que hicimos <span style={{ color: 'var(--celeste)' }}>juntos</span></h2>
-        <div className="linea" />
         <div className="inicio-concef__lista">
           {viajes.map((v) => {
             const c = v.ceferino, vid = c.video;
@@ -1250,7 +1245,6 @@ function Inauguracion() {
         <div className="inicio-casa__texto">
           <span className="antetitulo" style={{ color: 'var(--naranja)' }}>Inauguración · Mayo 2026</span>
           <h2 className="h2">Abrimos nuestra <span style={{ color: 'var(--celeste)' }}>casa en Trelew</span></h2>
-          <div className="linea" />
           <p className="bajada">En mayo inauguramos nuestro local con amigos, clientes y todos los que nos acompañan desde el primer viaje. Una noche para brindar, compartir y empezar a recorrer el mundo juntos.</p>
           <div className="inicio-casa__fotos">
             {fotos.map(([n, alt]) => <img key={n} src={'img/inauguracion/' + n + '.jpg'} alt={alt} loading="lazy" width="600" height="800" />)}
@@ -1549,7 +1543,6 @@ function Ficha({ v }) {
         <div className="f-como__texto">
           <span className="antetitulo" style={{ color: 'var(--bordo)' }}>Cómo fue</span>
           <h2 className="h2"><Titulo t={v.comoFueTitulo || 'Así lo *vivimos*'} /></h2>
-          <div className="linea" />
           {lleno(v.comoFue) ? v.comoFue.map((p, i) => <p key={i}>{p}</p>)
             : v.video ? <p>{v.comoFueVideo || 'Dale play: En el video te contamos cómo fue, de punta a punta.'}</p>
             : <Falta t="El relato de cómo fue el viaje (2 o 3 párrafos: el clima, el grupo, lo que más les gustó)." />}
@@ -1608,7 +1601,6 @@ function Ficha({ v }) {
           <div className="f-colab__texto">
             <span className="antetitulo" style={{ color: 'var(--naranja)' }}>En colaboración con</span>
             {co.logo ? <h2 className="f-colab__logo"><img src={r(co.logo)} alt={co.nombre} /></h2> : <h2 className="h2"><Titulo t={co.titulo || co.nombre} /></h2>}
-            <div className="linea" />
             {(co.texto || []).map((p, i) => <p key={i}>{p}</p>)}
             {co.link && <a className="f-apartado__link" href={co.link.url} target="_blank" rel="noopener">{co.link.texto}</a>}
             {co.consejo && <div className="f-colab__consejo"><span>El consejo del guía</span><p>{co.consejo}</p></div>}
@@ -1624,7 +1616,6 @@ function Ficha({ v }) {
             <div className="f-apartado__texto">
               <span className="antetitulo" style={{ color: 'var(--naranja)' }}>{ap.antetitulo}</span>
               <h2 className="h2"><Titulo t={ap.titulo} /></h2>
-              <div className="linea" />
               {(ap.texto || []).map((p, i) => <p key={i}>{p}</p>)}
               {lleno(ap.menu) && <ul className="f-apartado__menu">{ap.menu.map((m) => <li key={m}>{m}</li>)}</ul>}
               {ap.link && <a className="f-apartado__link" href={ap.link.url} target="_blank" rel="noopener">{ap.link.texto}</a>}
